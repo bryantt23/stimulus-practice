@@ -1,0 +1,54 @@
+<h1>Greetings#index</h1>
+<p>Find me in app/views/greetings/index.html.erb</p>
+
+
+<data data-controller="toggle">
+    <input type="checkbox" name="vehicle1" value="Bike"
+     data-action="click->toggle#toggle">
+    <label for="vehicle1">I has bike</label><br>
+    <input type="checkbox" name="vehicle2" value="Car"
+     data-action="click->toggle#toggle">
+    <label for="vehicle2">I has car</label><br>
+    <input type="checkbox" name="vehicle3" value="Shoes"
+     data-action="click->toggle#toggle">
+    <label for="vehicle3">I has shoes</label><br>
+</div>
+
+
+<div data-controller="toggle">
+    <p data-toggle-target="output1" data-action="click->toggle#toggle">
+        show me
+    </p>
+
+    <button  data-action="click->toggle#toggle">Toggle</button>
+</div>
+
+<div data-controller="toggle">
+    <p data-toggle-target="output1" data-action="click->toggle#toggle">
+        hiii 1
+    </p>
+        <p data-toggle-target="output2"  data-action="click->toggle#toggle">
+        hiii 2
+    </p>
+
+</div>
+
+<div data-controller="toggle">
+    <div data-toggle-target="output1" 
+     data-action="click->toggle#toggle"
+    style="height:100px; background-color: red">
+        i am a div
+    </div>
+
+    <div data-toggle-target="output2" 
+     data-action="click->toggle#toggle"
+    style="height:100px; background-color: blue">
+        i am a div
+    </div>
+</div> 
+
+
+    
+
+<div data-controller="hello">
+</div>
