@@ -8,9 +8,22 @@ export default class extends Controller {
     this.output2Target.style.visibility = 'hidden'
   }
 
-  toggle() {
-    const currentVisibility = this.output1Target.style.visibility
-    this.output1Target.style.visibility = currentVisibility === 'visible' ? 'hidden' : 'visible'
-    this.output2Target.style.visibility = currentVisibility === 'visible' ? 'visible' : 'hidden'
+  toggle(e) {
+    if (e.target.type === 'checkbox') {
+      const backgroundColor =
+        e.target.nextElementSibling.style.backgroundColor
+
+      if (backgroundColor === '') {
+        e.target.nextElementSibling.style.backgroundColor = 'green'
+      }
+      else {
+        e.target.nextElementSibling.style.backgroundColor = ''
+      }
+    }
+    else {
+      const currentVisibility = this.output1Target.style.visibility
+      this.output1Target.style.visibility = currentVisibility === 'visible' ? 'hidden' : 'visible'
+      this.output2Target.style.visibility = currentVisibility === 'visible' ? 'visible' : 'hidden'
+    }
   }
 }
