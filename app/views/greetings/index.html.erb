@@ -1,6 +1,12 @@
 <h1>Greetings#index</h1>
 <p>Find me in app/views/greetings/index.html.erb</p>
 
+        
+<div data-controller="input">
+        <label for="text" data-input-target="label">Enter:</label><br>
+        <input type="text" name="text" data-action="keyup->input#update">
+</div>
+
 
 <data data-controller="toggle">
     <input type="checkbox" name="vehicle1" value="Bike"
